@@ -1,0 +1,7 @@
+RAMO DE PUNTOS - ANDROID (LISTO PARA COMPILAR)
+=============================================
+1. Sube el contenido de esta carpeta (incluyendo la carpeta oculta .github)
+   a un repositorio nuevo en GitHub.
+2. Ve a la pestaña "Actions" en GitHub.
+3. El workflow "Build Android APK" se ejecutará automáticamente (o pulsa "Run workflow").
+4. Al terminar en verde, descarga el archivo .apk desde la sección "Artifacts".
